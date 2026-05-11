@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Lojëra me Vektorë</title>
+
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    background: #f0f4ff;
+  }
+
+  .box {
+    background: white;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  input {
+    width: 70px;
+    padding: 5px;
+    margin: 5px;
+  }
+
+  button {
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+</style>
+
+</head>
+
+<body>
+
+<h1>🎮 2 Lojëra me Vektorë</h1>
+
+<!-- LOJA 1 -->
+<div class="box">
+  <h2>🎯 Loja 1: Thesari</h2>
+  <p>Gjej shumën e vektorëve:</p>
+  <p>(3,2) + (4,-1) + (-2,5)</p>
+
+  <button onclick="loja1()">Shfaq përgjigjen</button>
+  <p id="rez1"></p>
+</div>
+
+<!-- LOJA 2 -->
+<div class="box">
+  <h2>🤖 Loja 2: Robot</h2>
+  <p>Pika fillestare: (2,3)</p>
+  <p>Vektori total: (8,-1)</p>
+  <p>Gjej pikën finale:</p>
+
+  X: <input id="x2">
+  Y: <input id="y2"><br>
+
+  <button onclick="loja2()">Kontrollo</button>
+  <p id="rez2"></p>
+</div>
+
+<script>
+
+// LOJA 1
+function loja1() {
+  let x = 3 + 4 - 2;
+  let y = 2 - 1 + 5;
+
+  document.getElementById("rez1").innerText =
+    "Përgjigja: (" + x + ", " + y + ")";
+}
+
+// LOJA 2
+function loja2() {
+  let x = parseInt(document.getElementById("x2").value);
+  let y = parseInt(document.getElementById("y2").value);
+
+  if (x === 10 && y === 2) {
+    document.getElementById("rez2").innerText = "✅ Saktë! (10,2)";
+  } else {
+    document.getElementById("rez2").innerText = "❌ Gabim, provo përsëri!";
+  }
+}
+
+</script>
+
+</body>
+</html>
